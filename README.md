@@ -1,10 +1,19 @@
 # MOOSE: Multiphysics Object-Oriented Simulation Environment
 
-<a href="https://www.youtube.com/watch?v=QPuK6OdF2hM"><img src="./img/2023-moose-workshop-part-1.png" alt="MOOSE Workshop Part 1" width="50%"></a>
-
-<a href="https://www.youtube.com/watch?v=JwbtDXRYPYo&t=11101s"><img src="./img/2023-moose-workshop-part-2.png" alt="MOOSE Workshop Part 2" width="50%"></a>
-
-<a href="https://www.youtube.com/watch?v=2tJwBsYaLaI"><img src="./img/2020-moose-workshop.png" alt="MOOSE Workshop" width="50%"></a>
+<table>
+<tr>
+<td>2023 MOOSE Workshop Part 1</td>
+<td><a href="https://www.youtube.com/watch?v=QPuK6OdF2hM"><img src="./img/2023-moose-workshop-part-1.png" alt="2023 MOOSE Workshop Part 1" width="50%"></a></td>
+</tr>
+<tr>
+<td>2023 MOOSE Workshop Part 2</td>
+<td><a href="https://www.youtube.com/watch?v=JwbtDXRYPYo&t=11101s"><img src="./img/2023-moose-workshop-part-2.png" alt="2023 MOOSE Workshop Part 2" width="50%"></a></td>
+</tr>
+<tr>
+<td>2020 MOOSE Workshop Part 1</td>
+<td><a href="https://www.youtube.com/watch?v=2tJwBsYaLaI"><img src="./img/2020-moose-workshop.png" alt="2020 MOOSE Workshop" width="50%"></a></td>
+</tr>
+</table>
 
 ## Overview
 
