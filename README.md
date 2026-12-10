@@ -1,5 +1,11 @@
 # MOOSE: Multiphysics Object-Oriented Simulation Environment
 
+<a href="https://www.youtube.com/watch?v=QPuK6OdF2hM"><img src="./img/2023-moose-workshop-part-1.png" alt=MOOSE Workshop Part 1" width="50%"></a>
+
+<a href="https://www.youtube.com/watch?v=JwbtDXRYPYo&t=11101s"><img src="./img/2023-moose-workshop-part-2.png" alt=MOOSE Workshop Part 2" width="50%"></a>
+
+<a href="https://www.youtube.com/watch?v=2tJwBsYaLaI"><img src="./img/2020-moose-workshop.png" alt=MOOSE Workshop" width="50%"></a>
+
 ## Overview
 
 [MOOSE](https://mooseframework.inl.gov/) is an open-source, parallel finite element framework for building simulation tools that solve coupled systems of partial differential equations. Idaho National Laboratory (INL) leads its development. Work began there in May 2008, and the project is released under the GNU Lesser General Public License (LGPL). The code is written in C++, and the source is hosted on GitHub under the `idaholab` organization.
