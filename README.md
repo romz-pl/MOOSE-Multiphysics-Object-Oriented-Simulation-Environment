@@ -15,7 +15,14 @@
 </tr>
 </table>
 
-[List of Publications](https://mooseframework.inl.gov/publications.html)
+<table>
+<tr>
+<td><img src="./img/logo.png" alt="MOOSE logo" width="50%"></td>
+<td><a href="https://mooseframework.inl.gov/publications.html">List of Publications</a></td>
+</tr>
+</table>
+
+
 
 ## Overview
 
