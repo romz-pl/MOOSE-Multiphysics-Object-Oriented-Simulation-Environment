@@ -13,12 +13,9 @@
 <td>2020 MOOSE Workshop Part 1</td>
 <td><a href="https://www.youtube.com/watch?v=2tJwBsYaLaI"><img src="./img/2020-moose-workshop.png" alt="2020 MOOSE Workshop" width="50%"></a></td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td><img src="./img/logo.png" alt="MOOSE logo" width="50%"></td>
 <td><a href="https://mooseframework.inl.gov/publications.html">List of Publications</a></td>
+<td><img src="./img/logo.png" alt="MOOSE logo" width="50%"></td>
 </tr>
 </table>
 
