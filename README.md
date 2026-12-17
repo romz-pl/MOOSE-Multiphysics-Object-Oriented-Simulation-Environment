@@ -118,3 +118,28 @@ Its limitations are also real. The learning curve is steep, because effective us
 ## Where to Learn More
 
 The official site is `mooseframework.inl.gov`, which hosts documentation, tutorials, and release notes. The source is at `github.com/idaholab/moose`. The original 2019 SoftwareX paper, "MOOSE: Enabling Massively Parallel Multiphysics Simulation" by Permann and colleagues, is the standard academic reference. Because MOOSE is actively developed, version-specific details such as module names, default solver settings, and supported platforms should be checked against the current documentation rather than taken from older sources.
+
+
+# Bibliography
+
+## Core MOOSE framework papers (SoftwareX "original software" and "software update" articles)
+
+1. *MOOSE: Enabling massively parallel multiphysics simulation.* [SoftwareX (2020) 11, 100430](https://doi.org/10.1016/j.softx.2020.100430)
+2. *2.0 – MOOSE: Enabling massively parallel multiphysics simulation.* [SoftwareX (2022) 20, 101202](https://doi.org/10.1016/j.softx.2022.101202)
+3. *3.0 – MOOSE: Enabling massively parallel multiphysics simulations.* [SoftwareX (2024) 26, 101690](https://doi.org/10.1016/j.softx.2024.101690)
+4. *4.0 MOOSE: Enabling massively parallel Multiphysics simulation.* [SoftwareX (2025) 31, 102264](https://doi.org/10.1016/j.softx.2025.102264)
+5. *5.0 MOOSE: Enabling massively parallel multiphysics simulation.* [SoftwareX (2026) 36, 103122](https://doi.org/10.1016/j.softx.2026.103122)
+
+## MOOSE module and application papers in SoftwareX
+
+6. *MOOSE Navier–Stokes module.* [SoftwareX (2023) 23, 101503](https://doi.org/10.1016/j.softx.2023.101503)
+7. *MOOSE Stochastic Tools: A module for performing parallel, memory-efficient in situ stochastic simulations.* [SoftwareX (2023) 22, 101345](https://doi.org/10.1016/j.softx.2023.101345)
+8. *The MOOSE electromagnetics module.* [SoftwareX (2024) 25, 101621](https://doi.org/10.1016/j.softx.2023.101621)
+9. *MOOSE optimization module: Physics-constrained optimization.* [SoftwareX (2024) 26, 101754](https://doi.org/10.1016/j.softx.2024.101754)
+
+**Mentioned in references but not fully verified:**
+
+- *Enabling scientific machine learning in MOOSE using Libtorch*, SoftwareX 23, 101489 (2023). Cited in the Torch-DPhys preprint.
+- *Kokkos-MOOSE: GPU-based multiphysics simulation in the MOOSE Framework* (Choi et al.), listed as submitted to SoftwareX in 2026. It may not be published yet.
+
+The MOOSE Thermal Hydraulics Module appeared in the search results, but it was published in the Journal of Open Source Software, not SoftwareX, so I've left it out.
