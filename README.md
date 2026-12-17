@@ -131,7 +131,7 @@ The official site is `mooseframework.inl.gov`, which hosts documentation, tutori
 
 # Bibliography
 
-## MOOSE Core framework papers
+## MOOSE Framework
 
 + MOOSE: Enabling massively parallel multiphysics simulation. [SoftwareX (2020) 11, 100430](https://doi.org/10.1016/j.softx.2020.100430)
 + 2.0 – MOOSE: Enabling massively parallel multiphysics simulation. [SoftwareX (2022) 20, 101202](https://doi.org/10.1016/j.softx.2022.101202)
@@ -139,7 +139,7 @@ The official site is `mooseframework.inl.gov`, which hosts documentation, tutori
 + 4.0 MOOSE: Enabling massively parallel Multiphysics simulation. [SoftwareX (2025) 31, 102264](https://doi.org/10.1016/j.softx.2025.102264)
 + 5.0 MOOSE: Enabling massively parallel multiphysics simulation. [SoftwareX (2026) 36, 103122](https://doi.org/10.1016/j.softx.2026.103122)
 
-## MOOSE module and application papers
+## MOOSE Modules
 
 + MOOSE Navier–Stokes module. [SoftwareX (2023) 23, 101503](https://doi.org/10.1016/j.softx.2023.101503)
 + MOOSE Stochastic Tools: A module for performing parallel, memory-efficient in situ stochastic simulations. [SoftwareX (2023) 22, 101345](https://doi.org/10.1016/j.softx.2023.101345)
