@@ -15,6 +15,8 @@
 </tr>
 </table>
 
+[List of Publications](https://mooseframework.inl.gov/publications.html)
+
 ## Overview
 
 [MOOSE](https://mooseframework.inl.gov/) is an open-source, parallel finite element framework for building simulation tools that solve coupled systems of partial differential equations. Idaho National Laboratory (INL) leads its development. Work began there in May 2008, and the project is released under the GNU Lesser General Public License (LGPL). The code is written in C++, and the source is hosted on GitHub under the `idaholab` organization.
